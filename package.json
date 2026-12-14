@@ -1,0 +1,19 @@
+{
+  "name": "pi-web-platform-bundle",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Packaging repo combining unmodified upstream @jmfederico/pi-web with platform plugin and secure defaults",
+  "scripts": {
+    "manifest": "node scripts/bundle-manifest.mjs"
+  },
+  "dependencies": {
+    "@jmfederico/pi-web": "1.202612.4"
+  },
+  "piPlatform": {
+    "upstreamRepo": "https://github.com/jmfederico/pi-web",
+    "upstreamTag": "v1.202612.4",
+    "upstreamCommit": "57a48a4",
+    "pluginSource": "https://github.com/xavier2code/code-phalanx (packages/pi-web-platform-plugin)"
+  }
+}

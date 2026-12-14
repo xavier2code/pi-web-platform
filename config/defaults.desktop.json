@@ -1,0 +1,12 @@
+{
+  "hostAccess": {
+    "mode": "restricted",
+    "hosts": ["127.0.0.1"]
+  },
+  "httpAccessLog": false,
+  "logLevel": "info",
+  "skipVersionCheck": true,
+  "plugins": {
+    "enabled": ["pi-platform"]
+  }
+}
